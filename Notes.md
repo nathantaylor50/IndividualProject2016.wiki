@@ -8,3 +8,6 @@ why player code is not all in one class - encapsulate code in case I needed to d
 Coroutines
 http://docs.unity3d.com/Manual/Coroutines.html
 https://unity3d.com/learn/tutorials/modules/intermediate/scripting/coroutines
+
+float.epsilon
+http://docs.unity3d.com/ScriptReference/Mathf.Epsilon.html
