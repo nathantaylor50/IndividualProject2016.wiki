@@ -4,3 +4,7 @@ using namespace in my project
 http://docs.unity3d.com/Manual/Namespaces.html
 
 why player code is not all in one class - encapsulate code in case I needed to do that when I have a second player character in the game (opponent)
+
+Coroutines
+http://docs.unity3d.com/Manual/Coroutines.html
+https://unity3d.com/learn/tutorials/modules/intermediate/scripting/coroutines
